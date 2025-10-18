@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread</title>
+</head>
+<body>
+    
+
+    <script>
+
+/* 1 st challenge
+        const userProfile = {
+        username: "VickyDev",
+        age: 21,
+        skills: ["HTML", "CSS"]
+        };
+
+        const updates = {
+        age: 22,
+        location: "India",
+        skills: ["JavaScript", "React"]
+        };
+    
+          
+      const updatedProfile = { ...userProfile ,...updates ,
+         skills:[...userProfile.skills , ...updates.skills] };
+      console.log( updatedProfile);
+
+  */
+
+  // challenge 2 merge two student 
+
+        const originalRecord = {
+        name: "Vigneshwaran",
+        rollNo: 23,
+        subjects: ["Math", "English"],
+        details: {
+            age: 21,
+            batch: "2025"
+        }
+        };
+
+        const updateRecord = {
+        subjects: ["JavaScript", "React"],
+        details: {
+            batch: "2026",
+            location: "Chennai"
+        }
+        };
+
+        
+        const finalRecord = { ...originalRecord , ...updateRecord ,
+         subjects:[ ...originalRecord.subjects , ...updateRecord.subjects],
+         details: { ...originalRecord.details,...updateRecord.details}
+
+        };
+        console.log( finalRecord)
+
+
+
+    </script>
+</body>
+</html>

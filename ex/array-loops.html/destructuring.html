@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+/*
+// destructuring 
+     const courseInfo = {
+        title: "JavaScript Mastery",
+        duration: "6 weeks",
+        instructor: {
+        name: "John Doe",
+        experience: "10 years",
+        contact: {
+        email: "john@jsmastery.com",
+        phone: "999-888-7777"
+     }
+    }
+  };
+
+  const { title , duration} = courseInfo ;
+  console.log( `title: ${title } , duration :${duration}`)
+
+
+   const {instructor: {name, experience } }= courseInfo;
+   console.log( `instructor's :${name } , experience :${experience}}`)
+
+   const { instructor: {contact: {email , phone} } }= courseInfo ;
+   console.log( ` email :${email} , phone: ${phone}}`)
+
+
+   console.log( ` ${title } is a ${duration} taught by ${name }
+   (${experience} experience ) you can contact him at ${email} or  phone: ${phone}}  `) */
+
+
+// task -2
+
+        const gameStats = {
+        team: "Shadow Blades",
+        coach: "Ravi Kumar",
+        players: [
+        {
+        name: "Vicky",
+        position: "Striker",
+        stats: {
+        goals: 12,
+        assists: 5
+        }
+        },
+        {
+        name: "Anu",
+        position: "Midfielder",
+        stats: {
+        goals: 6,
+        assists: 8
+        }
+        }
+        ]
+        };
+
+const {team ,coach } = gameStats;
+console.log (` ${team}  coached by :${ coach} `);
+
+const { players:[{ name , position }]}= gameStats;
+console.log (`${name } ,${position}`)
+
+const { players :[{stats :{goals , assists}}]} = gameStats;
+
+
+console.log (`${team}  is Coached by ${ coach}. 
+Top player :${name} - ${position} ( Goals : ${goals}, Assists : ${assists}) `)
+
+    </script>
+
+</body>
+</html>

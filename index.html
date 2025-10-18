@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1> radius</h1>
+ <label>radius:</label>
+ <input type="text" id="mytext">
+ 
+ <button id="mySubmit">Submit</button>
+<h3 class="myh3 "></h3>
+<script>
+
+const PI = 3.14;
+let radius;
+let circumstance;
+
+document.getElementById("mySubmit").onclick = function(){
+ radius= document.getElementById("mytext").value;
+  radius = Number(radius);
+ circumstance= 2 * PI * radius ;
+document.querySelector(".myh3").innerHTML = circumstance
+
+
+}
+
+</script>
+
+</body>
+</html>

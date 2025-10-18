@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+        }
+          button{
+            font-size: 3em;
+            border: 2px solid black;
+            padding: 5px 25px;
+            border-radius: 5px;
+            background-color: rgb(206, 181, 181);
+          }
+
+          button:hover{
+            background-color: rgb(228, 136, 136);
+          }
+          label{
+            font-size: 2em;
+             font-family: verdana;
+            color: rgb(204, 181, 181);
+        }
+          
+        p{
+            font-size: 3em;
+            font-family: verdana;
+            color: rgb(204, 181, 181);
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <button class="myButton" onclick="onclickBtn()" id="but "> roll</button><br><br>
+    <label class=" mylable"></label><br><br>
+    <button class=" myBtn2" onclick="resetbtn()" id="but "> reset</button><br><br>
+
+    <p class="para " > </p>
+
+<script>
+  
+    function onclickBtn (){
+
+        const randomNumber = Math.floor(Math.random()*6)+1;
+        mylable = document.querySelector(".mylable");
+        
+        mylable.innerHTML = randomNumber.innerHTML= `your value is ${randomNumber}`
+       // mylable.innerHTML = `your value is ${randomNumber}`
+
+    }
+
+    function resetbtn (){
+
+        const reset = 0 ;
+        mylable.innerHTML = reset;
+
+       let  para = document.querySelector(".para");
+        para.innerHTML = `your value is reseted into : ${reset} `
+    }
+
+    
+
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+    <script>
+        const userProfile = {
+        username: "VickyDev",
+        age: 21,
+        isLoggedIn: true
+        };
+
+        const json = JSON.stringify(userProfile);
+        console.log(json);
+        let fakeStorage ="";
+        fakeStorage = json;
+        console.log(fakeStorage)
+       
+        const parse = JSON.parse(fakeStorage);
+        console.log(`user ${parse.username} is ${parse.age} years old and is currently logged in ${parse.isLoggedIn }`) // my real name is vigneshwaran my sur name is vicky ok 
+
+    </script>
+</body>
+</html>

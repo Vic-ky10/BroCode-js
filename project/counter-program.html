@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    #myp{
+        display: block;
+         text-align: center;
+        font-size: 6em;
+        font-family: 'Lucida Sans';
+     }
+    #btnContainer{
+          text-align: center;
+        
+    }
+   .but{
+  
+    font-size:1.5em;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: blue;
+    transition: background-color 0.25;
+ 
+
+   } 
+    .but:hover{
+        background-color: rgb(151, 151, 236);
+    
+    }
+
+
+    </style>
+</head>
+<body>
+      <p id="myp" > 0 </p>
+      <div id="btnContainer" >
+         <button id=" bu1"class="but">decrease</button>
+       <button id="bu2 " class="but " >reset</button>
+        <button id="bu3"  class="but ">increase</button></div>
+     
+
+
+        <script>
+        
+        const decrease = document.getElementById("bu1");
+        const increase = document.getElementById("bu3");
+        const reset = document.getElementsByid("bu2");
+        const para = document.getElementById("myp");
+
+        let number = 0;
+
+      
+
+        decrease.onclick = function(){
+            number += 1 ;
+
+            para.innerHTML = number;                                                                                                                                            
+            
+
+        }
+          
+
+        </script>
+</body>
+</html>
